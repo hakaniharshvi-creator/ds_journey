@@ -5,3 +5,5 @@ my 15 week Data Science and AI/ML Learning Journey.
 -day 1: colab, markdown and basic python 
 
 -day 2: Variables and data types
+
+-day 3: Operators and conditions
