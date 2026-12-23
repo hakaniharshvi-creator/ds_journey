@@ -7,3 +7,5 @@ my 15 week Data Science and AI/ML Learning Journey.
 -day 2: Variables and data types
 
 -day 3: Operators and conditions
+
+-day 4: Loops
