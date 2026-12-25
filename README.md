@@ -11,3 +11,5 @@ my 15 week Data Science and AI/ML Learning Journey.
 -day 4: Loops
 
 -day 5 : strings
+
+-day 6 : Lists and tuples
