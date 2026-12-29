@@ -15,3 +15,7 @@ my 15 week Data Science and AI/ML Learning Journey.
 -day 6 : Lists and tuples
 
 -day7 : recap w1
+
+-day 8: dictionary and sets
+
+-
