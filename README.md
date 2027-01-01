@@ -19,3 +19,5 @@ my 15 week Data Science and AI/ML Learning Journey.
 -day 8: dictionary and sets
 
 -day 9: functions
+
+-day 10 :Files and exceptions 
